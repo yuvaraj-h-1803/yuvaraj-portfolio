@@ -520,7 +520,7 @@ export default function Home() {
               className="pointer-events-none absolute -bottom-24 left-12 h-64 w-64 rounded-full bg-[#e8684d]/20 blur-3xl"
             />
 
-            <div className="relative z-10 grid grid-cols-1 items-center gap-10 lg:grid-cols-[1.05fr_0.95fr]">
+            <div className="relative z-10 grid grid-cols-1 items-center gap-10 lg:grid-cols-[0.92fr_1.08fr]">
               <div>
                 <p className="font-mono text-[11px] uppercase tracking-[0.15em] text-[#98a8ff]">
                   05 / Get In Touch
@@ -591,17 +591,17 @@ export default function Home() {
                     href={profile.linkedinUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center justify-between rounded-2xl border border-[#2a3854] bg-[#1a263c]/90 px-5 py-4 transition-colors hover:border-[#6e82f3]"
+                    className="flex items-center justify-between gap-3 rounded-2xl border border-[#2a3854] bg-[#1a263c]/90 px-5 py-4 transition-colors hover:border-[#6e82f3]"
                   >
-                    <div>
+                    <div className="min-w-0">
                       <span className="block font-mono text-[10px] uppercase tracking-[0.12em] text-[#8f9bb4]">
                         LinkedIn
                       </span>
-                      <span className="mt-1 block truncate text-sm font-medium text-white">
+                      <span className="mt-1 block truncate text-[13px] font-medium text-white">
                         {profile.linkedinDisplay}
                       </span>
                     </div>
-                    <span aria-hidden="true" className="text-[#98a8ff]">
+                    <span aria-hidden="true" className="shrink-0 text-[#98a8ff]">
                       ↗
                     </span>
                   </a>
