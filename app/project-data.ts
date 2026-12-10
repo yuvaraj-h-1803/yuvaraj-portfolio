@@ -54,7 +54,7 @@ export const experience = [
   {
     company: "XMEDIA SOLUTIONS",
     role: "Frontend Developer",
-    period: "July 2025 – October 2026",
+    period: "Nov 29, 2024 – October 2026",
     location: "SaaS, Portals & Web Platforms",
     stack: [
       "React.js",

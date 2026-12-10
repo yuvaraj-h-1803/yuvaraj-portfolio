@@ -135,7 +135,7 @@ export function HeroShowcase() {
             <p className="mt-1 text-xs font-semibold text-[#141e30]">
               Xmedia Solutions
             </p>
-            <p className="text-[11px] text-[#5a6478]">Jul 2025 – Oct 2026</p>
+            <p className="text-[11px] text-[#5a6478]">Nov 29, 2024 – Oct 2026</p>
           </div>
           <div>
             <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#7a8294]">
