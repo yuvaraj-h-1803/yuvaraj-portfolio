@@ -24,7 +24,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Yuvaraj H | Frontend Developer",
   description:
-    "Portfolio of Yuvaraj H — Frontend Developer in Qatar with 1+ years of experience building React.js, Angular, Next.js, WordPress, and Strapi CMS applications.",
+    "Portfolio of Yuvaraj H — Frontend Developer in Qatar with 2 years of experience building React.js, Angular, Next.js, WordPress, and Strapi CMS applications.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

@@ -144,7 +144,7 @@ export function HeroShowcase() {
             <p className="mt-1 text-xs font-semibold text-[#141e30]">
               {activeTab.example}
             </p>
-            <p className="text-[11px] text-[#5a6478]">1+ yrs frontend delivery</p>
+            <p className="text-[11px] text-[#5a6478]">2 yrs frontend delivery</p>
           </div>
         </div>
       </div>

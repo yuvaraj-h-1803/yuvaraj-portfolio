@@ -161,7 +161,7 @@ export default function Home() {
                   I&apos;m <strong className="font-semibold text-[#141e30]">Yuvaraj H</strong>, a{" "}
                   {profile.role} with{" "}
                   <strong className="font-semibold text-[#141e30]">
-                    1+ years of experience
+                    2 years of experience
                   </strong>{" "}
                   building SaaS platforms, admin dashboards, customer &amp; reseller portals,
                   and CMS-driven business websites using React.js, Angular, Next.js, and
@@ -199,7 +199,7 @@ export default function Home() {
                     <dt className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#7a8294]">
                       Experience
                     </dt>
-                    <dd className="mt-1 font-serif text-xl text-[#141e30]">1+ Years</dd>
+                    <dd className="mt-1 font-serif text-xl text-[#141e30]">2 Years</dd>
                   </div>
                   <div>
                     <dt className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#7a8294]">

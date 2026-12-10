@@ -33,9 +33,9 @@ export const profile = {
   name: "Yuvaraj H",
   role: "Frontend Developer",
   tagline: "Frontend Developer crafting clear, responsive web products.",
-  experienceYears: "1+ Years",
+  experienceYears: "2 Years",
   summary:
-    "Frontend Developer with 1+ years of experience developing responsive web applications using React.js, Angular, Next.js and WordPress. Experienced in building user interfaces for SaaS platforms, admin dashboards, customer and reseller portals, and business websites.",
+    "Frontend Developer with 2 years of experience developing responsive web applications using React.js, Angular, Next.js and WordPress. Experienced in building user interfaces for SaaS platforms, admin dashboards, customer and reseller portals, and business websites.",
   secondarySummary:
     "Skilled in reusable UI development, REST API integration, CMS-based websites, troubleshooting and ongoing application maintenance.",
   email: "Yuvaraj.hari1803@gmail.com",
