@@ -520,7 +520,7 @@ export default function Home() {
               className="pointer-events-none absolute -bottom-24 left-12 h-64 w-64 rounded-full bg-[#e8684d]/20 blur-3xl"
             />
 
-            <div className="relative z-10 grid grid-cols-1 items-end gap-10 lg:grid-cols-[1.2fr_0.8fr]">
+            <div className="relative z-10 grid grid-cols-1 items-center gap-10 lg:grid-cols-[1.05fr_0.95fr]">
               <div>
                 <p className="font-mono text-[11px] uppercase tracking-[0.15em] text-[#98a8ff]">
                   05 / Get In Touch
@@ -529,73 +529,83 @@ export default function Home() {
                   Have a frontend role or{" "}
                   <span className="italic text-[#ff9f87]">project in mind?</span>
                 </h2>
-                <p className="mt-4 max-w-[520px] text-sm leading-relaxed text-[#bcc5da] sm:text-base">
+                <p className="mt-4 max-w-[480px] text-sm leading-relaxed text-[#bcc5da] sm:text-base">
                   Available in Qatar on a Work Visa for Frontend Developer roles across
-                  React.js, Angular, Next.js, Strapi CMS, and WordPress.
+                  React.js, Angular, Next.js, Node.js, Strapi CMS, and WordPress.
                 </p>
+              </div>
 
-                <div className="mt-7 flex flex-wrap items-center gap-3">
+              <div className="flex flex-col gap-3">
+                {/* Mail ID above mobile number */}
+                <div className="flex flex-wrap items-center gap-2.5">
                   <a
                     href={`mailto:${profile.email}`}
-                    className="inline-flex items-center gap-2 rounded-full bg-[#e8684d] px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#f17b62] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                    className="inline-flex flex-1 items-center justify-between gap-2 rounded-2xl bg-[#e8684d] px-5 py-3.5 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#f17b62] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
                   >
-                    <span>Email {profile.email}</span>
+                    <span className="truncate">Email {profile.email}</span>
                     <span aria-hidden="true">↗</span>
                   </a>
                   <CopyEmailButton email={profile.email} variant="dark" />
+                </div>
+
+                {/* Resume & Cover Letter above mobile number */}
+                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                   <a
                     href={profile.resumePath}
                     download={profile.resumeDownloadName}
-                    className="inline-flex items-center gap-2 rounded-full border border-[#394762] bg-[#1e2a42] px-5 py-2.5 text-xs font-medium text-[#e5eaf5] transition-colors hover:border-white hover:text-white"
+                    className="flex items-center justify-between rounded-2xl border border-[#394762] bg-[#1e2a42] px-5 py-3.5 text-xs font-medium text-[#e5eaf5] transition-colors hover:border-white hover:text-white"
                   >
-                    Download resume
+                    <span>Download resume</span>
+                    <span aria-hidden="true">↓</span>
                   </a>
                   <a
                     href={profile.coverLetterPath}
                     download={profile.coverLetterDownloadName}
-                    className="inline-flex items-center gap-2 rounded-full border border-[#394762] bg-[#1e2a42] px-5 py-2.5 text-xs font-medium text-[#e5eaf5] transition-colors hover:border-white hover:text-white"
+                    className="flex items-center justify-between rounded-2xl border border-[#394762] bg-[#1e2a42] px-5 py-3.5 text-xs font-medium text-[#e5eaf5] transition-colors hover:border-white hover:text-white"
                   >
-                    Cover letter ↓
+                    <span>Cover letter</span>
+                    <span aria-hidden="true">↓</span>
                   </a>
                 </div>
-              </div>
 
-              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-1">
-                <a
-                  href={profile.phoneHref}
-                  className="flex items-center justify-between rounded-2xl border border-[#2a3854] bg-[#1a263c]/90 px-5 py-4 transition-colors hover:border-[#6e82f3]"
-                >
-                  <div>
-                    <span className="block font-mono text-[10px] uppercase tracking-[0.12em] text-[#8f9bb4]">
-                      Phone / WhatsApp
+                {/* Mobile number & LinkedIn */}
+                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                  <a
+                    href={profile.phoneHref}
+                    className="flex items-center justify-between rounded-2xl border border-[#2a3854] bg-[#1a263c]/90 px-5 py-4 transition-colors hover:border-[#6e82f3]"
+                  >
+                    <div>
+                      <span className="block font-mono text-[10px] uppercase tracking-[0.12em] text-[#8f9bb4]">
+                        Phone / WhatsApp
+                      </span>
+                      <span className="mt-1 block font-mono text-sm font-medium text-white">
+                        {profile.phone}
+                      </span>
+                    </div>
+                    <span aria-hidden="true" className="text-[#98a8ff]">
+                      ↗
                     </span>
-                    <span className="mt-1 block font-mono text-sm font-medium text-white">
-                      {profile.phone}
-                    </span>
-                  </div>
-                  <span aria-hidden="true" className="text-[#98a8ff]">
-                    ↗
-                  </span>
-                </a>
+                  </a>
 
-                <a
-                  href={profile.linkedinUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center justify-between rounded-2xl border border-[#2a3854] bg-[#1a263c]/90 px-5 py-4 transition-colors hover:border-[#6e82f3]"
-                >
-                  <div>
-                    <span className="block font-mono text-[10px] uppercase tracking-[0.12em] text-[#8f9bb4]">
-                      LinkedIn
+                  <a
+                    href={profile.linkedinUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-between rounded-2xl border border-[#2a3854] bg-[#1a263c]/90 px-5 py-4 transition-colors hover:border-[#6e82f3]"
+                  >
+                    <div>
+                      <span className="block font-mono text-[10px] uppercase tracking-[0.12em] text-[#8f9bb4]">
+                        LinkedIn
+                      </span>
+                      <span className="mt-1 block truncate text-sm font-medium text-white">
+                        {profile.linkedinDisplay}
+                      </span>
+                    </div>
+                    <span aria-hidden="true" className="text-[#98a8ff]">
+                      ↗
                     </span>
-                    <span className="mt-1 block text-sm font-medium text-white">
-                      {profile.linkedinDisplay}
-                    </span>
-                  </div>
-                  <span aria-hidden="true" className="text-[#98a8ff]">
-                    ↗
-                  </span>
-                </a>
+                  </a>
+                </div>
               </div>
             </div>
           </div>
