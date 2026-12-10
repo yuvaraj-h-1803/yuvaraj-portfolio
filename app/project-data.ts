@@ -47,7 +47,9 @@ export const profile = {
   linkedinUrl: "https://www.linkedin.com/in/yuvarajh18",
   linkedinDisplay: "linkedin.com/in/yuvarajh18",
   resumePath: "/resume.pdf",
+  resumeDownloadName: "Yuvaraj's Resume.pdf",
   coverLetterPath: "/cover-letter.pdf",
+  coverLetterDownloadName: "Yuvaraj's Cover Letter.pdf",
 } as const;
 
 export const experience = [

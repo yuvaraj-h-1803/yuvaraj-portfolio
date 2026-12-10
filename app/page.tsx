@@ -178,14 +178,14 @@ export default function Home() {
                   </a>
                   <a
                     href={profile.resumePath}
-                    download
+                    download={profile.resumeDownloadName}
                     className="inline-flex items-center gap-2 rounded-full border border-[#141e30] px-5 py-3 text-sm font-medium text-[#141e30] transition-all hover:-translate-y-0.5 hover:bg-[#141e30] hover:text-[#faf8f4] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#3b52e5]"
                   >
                     Download resume
                   </a>
                   <a
                     href={profile.coverLetterPath}
-                    download="Yuvaraj_H_Cover_Letter.pdf"
+                    download={profile.coverLetterDownloadName}
                     className="inline-flex items-center gap-2 rounded-full border border-[#d8d2c6] bg-[#fffdf9] px-5 py-3 text-sm font-medium text-[#141e30] transition-all hover:-translate-y-0.5 hover:border-[#3b52e5] hover:text-[#3b52e5] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#3b52e5]"
                   >
                     Cover letter ↓
@@ -545,14 +545,14 @@ export default function Home() {
                   <CopyEmailButton email={profile.email} variant="dark" />
                   <a
                     href={profile.resumePath}
-                    download
+                    download={profile.resumeDownloadName}
                     className="inline-flex items-center gap-2 rounded-full border border-[#394762] bg-[#1e2a42] px-5 py-2.5 text-xs font-medium text-[#e5eaf5] transition-colors hover:border-white hover:text-white"
                   >
                     Download resume
                   </a>
                   <a
                     href={profile.coverLetterPath}
-                    download="Yuvaraj_H_Cover_Letter.pdf"
+                    download={profile.coverLetterDownloadName}
                     className="inline-flex items-center gap-2 rounded-full border border-[#394762] bg-[#1e2a42] px-5 py-2.5 text-xs font-medium text-[#e5eaf5] transition-colors hover:border-white hover:text-white"
                   >
                     Cover letter ↓

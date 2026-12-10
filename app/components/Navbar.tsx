@@ -63,7 +63,7 @@ export function Navbar({ basePath = "" }: NavbarProps) {
           </a>
           <a
             href={profile.coverLetterPath}
-            download="Yuvaraj_H_Cover_Letter.pdf"
+            download={profile.coverLetterDownloadName}
             className="hidden items-center gap-1.5 rounded-full border border-[#d8d2c6] bg-[#fffdf9] px-3.5 py-2 text-xs font-medium text-[#141e30] transition-colors hover:border-[#3b52e5] hover:text-[#3b52e5] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#3b52e5] sm:inline-flex"
           >
             <span>Cover Letter</span>
@@ -84,7 +84,7 @@ export function Navbar({ basePath = "" }: NavbarProps) {
           </a>
           <a
             href={profile.resumePath}
-            download
+            download={profile.resumeDownloadName}
             className="inline-flex items-center gap-1.5 rounded-full bg-[#141e30] px-4 py-2 text-xs font-medium text-[#faf8f4] transition-all hover:bg-[#2a3b5c] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#3b52e5]"
           >
             <span>Resume</span>
@@ -152,7 +152,7 @@ export function Navbar({ basePath = "" }: NavbarProps) {
             ))}
             <a
               href={profile.coverLetterPath}
-              download="Yuvaraj_H_Cover_Letter.pdf"
+              download={profile.coverLetterDownloadName}
               onClick={() => setMenuOpen(false)}
               className="rounded-lg px-2 py-1.5 text-sm font-medium text-[#141e30] transition-colors hover:bg-[#efece4]"
             >
